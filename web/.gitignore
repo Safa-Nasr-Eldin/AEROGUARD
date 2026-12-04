@@ -1,0 +1,6 @@
+node_modules/
+.next/
+next-env.d.ts
+*.tsbuildinfo
+# Copied from ../explorer_data by `npm run data:sync`; the R exports are canonical.
+public/data/

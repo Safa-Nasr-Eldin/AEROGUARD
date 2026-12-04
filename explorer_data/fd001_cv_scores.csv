@@ -1,0 +1,4 @@
+"scope","model","engines","MAE","RMSE","bias","expanded_terms"
+"training_cv_pooled","age",100,33.7601737960091,43.3295420324998,11.4360236762145,"sensor_3 + sensor_11 + sensor_4"
+"training_cv_pooled","age_sensor_3",100,31.0685657902971,38.6617143821934,9.95489769934564,"sensor_3 + sensor_11 + sensor_4"
+"training_cv_pooled","expanded",100,29.5093046437487,35.8746871844647,8.39243136243777,"sensor_3 + sensor_11 + sensor_4"
