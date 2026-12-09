@@ -1,0 +1,403 @@
+{
+  "blender": "5.2.5 LTS",
+  "modules": {
+    "AG_MOD_COMB": {
+      "triangles": 370392,
+      "meshes": 14,
+      "parts": {
+        "AG_COMB_CaseBolts": 53760,
+        "AG_COMB_Cowls": 21120,
+        "AG_COMB_Diffuser": 9600,
+        "AG_COMB_DiffuserStruts": 720,
+        "AG_COMB_DilutionCollars": 72960,
+        "AG_COMB_Dome": 9836,
+        "AG_COMB_FuelNozzles": 35040,
+        "AG_COMB_HeatShields": 9276,
+        "AG_COMB_Igniters": 1032,
+        "AG_COMB_InnerCase": 3840,
+        "AG_COMB_LinerInner": 44556,
+        "AG_COMB_LinerOuter": 51916,
+        "AG_COMB_OuterCase": 20736,
+        "AG_COMB_Swirlers": 36000
+      }
+    },
+    "AG_MOD_EXH": {
+      "triangles": 12508,
+      "meshes": 5,
+      "parts": {
+        "AG_EXH_CoreNozzle": 3840,
+        "AG_EXH_FrameStruts": 1632,
+        "AG_EXH_Plug": 1792,
+        "AG_EXH_RearFrame": 5120,
+        "AG_EXH_ShaftStub": 124
+      }
+    },
+    "AG_MOD_FAN": {
+      "triangles": 408828,
+      "meshes": 15,
+      "parts": {
+        "AG_FAN_AnnulusFillers": 28160,
+        "AG_FAN_Blades": 109648,
+        "AG_FAN_Disk": 19536,
+        "AG_FAN_Spinner": 11264,
+        "AG_FAN_SpinnerFairing": 13056,
+        "AG_FAN_SpinnerScrews": 11520,
+        "AG_FAN_Case": 32768,
+        "AG_FAN_CaseBolts": 57344,
+        "AG_FAN_CaseDressing": 9996,
+        "AG_FAN_CaseRibs": 18432,
+        "AG_FAN_LinerAft": 6144,
+        "AG_FAN_LinerFwd": 6144,
+        "AG_FAN_OGV": 61776,
+        "AG_FAN_RubStrip": 6144,
+        "AG_FAN_Splitter": 16896
+      }
+    },
+    "AG_MOD_HPC": {
+      "triangles": 538240,
+      "meshes": 29,
+      "parts": {
+        "AG_HPC_R1_Blades": 5712,
+        "AG_HPC_R2_Blades": 5984,
+        "AG_HPC_R3_Blades": 101184,
+        "AG_HPC_R3_Disk": 36864,
+        "AG_HPC_R3_DrumBolts": 26880,
+        "AG_HPC_R4_Blades": 6528,
+        "AG_HPC_R5_Blades": 6800,
+        "AG_HPC_R6_Blades": 7072,
+        "AG_HPC_R7_Blades": 7344,
+        "AG_HPC_R8_Blades": 7616,
+        "AG_HPC_R9_Blades": 7888,
+        "AG_HPC_DrumAft": 6656,
+        "AG_HPC_DrumFwd": 6144,
+        "AG_HPC_S1_Vanes": 7072,
+        "AG_HPC_S2_Vanes": 7344,
+        "AG_HPC_Case": 12288,
+        "AG_HPC_CaseBolts": 43008,
+        "AG_HPC_S3_InnerShroud": 4608,
+        "AG_HPC_S3_UnisonRing": 6144,
+        "AG_HPC_S3_Vanes": 112384,
+        "AG_HPC_S3_VSVLinkage": 45312,
+        "AG_HPC_S4_Vanes": 7888,
+        "AG_HPC_S5_Vanes": 8160,
+        "AG_HPC_S6_Vanes": 8432,
+        "AG_HPC_S7_Vanes": 8704,
+        "AG_HPC_S8_Vanes": 8976,
+        "AG_HPC_S9_Vanes": 9248,
+        "AG_HPC_CaseAft": 8320,
+        "AG_HPC_CaseFwd": 7680
+      }
+    },
+    "AG_MOD_HPT": {
+      "triangles": 35392,
+      "meshes": 6,
+      "parts": {
+        "AG_HPT_Disks": 4608,
+        "AG_HPT_R1_Blades": 7344,
+        "AG_HPT_R2_Blades": 7344,
+        "AG_HPT_Case": 5760,
+        "AG_HPT_NGV1": 5168,
+        "AG_HPT_NGV2": 5168
+      }
+    },
+    "AG_MOD_LPC": {
+      "triangles": 69376,
+      "meshes": 10,
+      "parts": {
+        "AG_LPC_Drum": 9216,
+        "AG_LPC_R1_Blades": 6256,
+        "AG_LPC_R2_Blades": 6256,
+        "AG_LPC_R3_Blades": 6256,
+        "AG_LPC_Case": 11520,
+        "AG_LPC_S1_Vanes": 7888,
+        "AG_LPC_S2_Vanes": 7888,
+        "AG_LPC_S3_Vanes": 7888,
+        "AG_LPC_Struts": 1088,
+        "AG_LPC_TransitionDuct": 5120
+      }
+    },
+    "AG_MOD_LPT": {
+      "triangles": 89408,
+      "meshes": 10,
+      "parts": {
+        "AG_LPT_Drum": 7168,
+        "AG_LPT_R1_Blades": 8432,
+        "AG_LPT_R2_Blades": 8976,
+        "AG_LPT_R3_Blades": 9520,
+        "AG_LPT_R4_Blades": 10064,
+        "AG_LPT_Case": 11520,
+        "AG_LPT_NGV1": 7616,
+        "AG_LPT_NGV2": 8160,
+        "AG_LPT_NGV3": 8704,
+        "AG_LPT_NGV4": 9248
+      }
+    }
+  },
+  "total_triangles": 1524144,
+  "modules_manifest": [
+    {
+      "id": "fan",
+      "node": "AG_MOD_FAN",
+      "assembled": {
+        "t": [
+          -0.125,
+          0.0,
+          -0.0
+        ],
+        "r": [
+          0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "note": "Production: Phase 1A fan module",
+      "rotors": [
+        "AG_ROT_FAN_1"
+      ],
+      "stators": [
+        "AG_STA_FAN_1"
+      ]
+    },
+    {
+      "id": "lpc",
+      "node": "AG_MOD_LPC",
+      "assembled": {
+        "t": [
+          -0.66,
+          0.0,
+          -0.0
+        ],
+        "r": [
+          0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "note": "Production: illustrative 3-stage booster on the LP spool",
+      "rotors": [
+        "AG_ROT_LPC_1"
+      ],
+      "stators": [
+        "AG_STA_LPC_1"
+      ]
+    },
+    {
+      "id": "hpc",
+      "node": "AG_MOD_HPC",
+      "assembled": {
+        "t": [
+          -1.415,
+          0.0,
+          -0.0
+        ],
+        "r": [
+          0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "note": "Production: 9 stages; stage 3 is the Phase 1A look-development stage",
+      "rotors": [
+        "AG_ROT_HPC_1",
+        "AG_ROT_HPC_2",
+        "AG_ROT_HPC_3",
+        "AG_ROT_HPC_4",
+        "AG_ROT_HPC_5",
+        "AG_ROT_HPC_6",
+        "AG_ROT_HPC_7",
+        "AG_ROT_HPC_8",
+        "AG_ROT_HPC_9",
+        "AG_ROT_HPC_DrumAft",
+        "AG_ROT_HPC_DrumFwd"
+      ],
+      "stators": [
+        "AG_STA_HPC_1",
+        "AG_STA_HPC_2",
+        "AG_STA_HPC_3",
+        "AG_STA_HPC_4",
+        "AG_STA_HPC_5",
+        "AG_STA_HPC_6",
+        "AG_STA_HPC_7",
+        "AG_STA_HPC_8",
+        "AG_STA_HPC_9",
+        "AG_STA_HPC_CaseAft",
+        "AG_STA_HPC_CaseFwd"
+      ]
+    },
+    {
+      "id": "combustor",
+      "node": "AG_MOD_COMB",
+      "assembled": {
+        "t": [
+          -2.025,
+          0.0,
+          -0.0
+        ],
+        "r": [
+          0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "note": "Production: Phase 1A annular combustor",
+      "rotors": [],
+      "stators": [
+        "AG_STA_COMB_1"
+      ]
+    },
+    {
+      "id": "hpt",
+      "node": "AG_MOD_HPT",
+      "assembled": {
+        "t": [
+          -2.335,
+          0.0,
+          -0.0
+        ],
+        "r": [
+          0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "note": "Production: illustrative 2-stage HP turbine",
+      "rotors": [
+        "AG_ROT_HPT_1"
+      ],
+      "stators": [
+        "AG_STA_HPT_1"
+      ]
+    },
+    {
+      "id": "lpt",
+      "node": "AG_MOD_LPT",
+      "assembled": {
+        "t": [
+          -2.72,
+          0.0,
+          -0.0
+        ],
+        "r": [
+          0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "note": "Production: illustrative 4-stage LP turbine on the LP spool",
+      "rotors": [
+        "AG_ROT_LPT_1"
+      ],
+      "stators": [
+        "AG_STA_LPT_1"
+      ]
+    },
+    {
+      "id": "exhaust",
+      "node": "AG_MOD_EXH",
+      "assembled": {
+        "t": [
+          -3.325,
+          0.0,
+          -0.0
+        ],
+        "r": [
+          0.0,
+          0.0,
+          -0.0,
+          1.0
+        ],
+        "s": [
+          1.0,
+          1.0,
+          1.0
+        ]
+      },
+      "note": "Production: illustrative turbine rear frame, core nozzle and plug",
+      "rotors": [],
+      "stators": [
+        "AG_STA_EXH_1"
+      ]
+    }
+  ],
+  "hotspots": [
+    {
+      "id": "sensor_11",
+      "node": "AG_HOT_SENSOR_11",
+      "parent": "AG_MOD_HPC",
+      "positionLocal": [
+        -0.35,
+        0.405947,
+        0.147753
+      ],
+      "station": "3",
+      "assumedSymbol": "Ps30",
+      "mappingStatus": "conditional",
+      "note": "Illustrative HPC-outlet (station 3) location; assumes dataset columns follow Saxena et al. (2008) Table 2 order"
+    },
+    {
+      "id": "sensor_3",
+      "node": "AG_HOT_SENSOR_3",
+      "parent": "AG_MOD_HPC",
+      "positionLocal": [
+        -0.35,
+        0.405947,
+        -0.147753
+      ],
+      "station": "3",
+      "assumedSymbol": "T30",
+      "mappingStatus": "conditional",
+      "note": "Illustrative HPC-outlet (station 3) location; assumes dataset columns follow Saxena et al. (2008) Table 2 order"
+    },
+    {
+      "id": "sensor_4",
+      "node": "AG_HOT_SENSOR_4",
+      "parent": "AG_MOD_LPT",
+      "positionLocal": [
+        -0.275,
+        0.632,
+        -0.0
+      ],
+      "station": "5",
+      "assumedSymbol": "T50",
+      "mappingStatus": "conditional",
+      "note": "Illustrative location; assumes dataset columns follow Saxena et al. (2008) Table 2 order"
+    }
+  ],
+  "total_s": 20.75
+}

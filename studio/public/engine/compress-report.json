@@ -1,0 +1,372 @@
+{
+  "raw": {
+    "bytes": 46243244,
+    "triangles": 1524144
+  },
+  "output": {
+    "file": "aeroguard-engine.glb",
+    "bytes": 8187660,
+    "triangles": 624224,
+    "sha256": "48f450ea8ea80e4c662eb6bf74c8648887bb5a929bce15a9885ec3820bcbd2c8"
+  },
+  "semanticNodes": 132,
+  "semanticDifferences": [],
+  "perPart": {
+    "AG_COMB_CaseBolts": [
+      53760,
+      15164
+    ],
+    "AG_COMB_Cowls": [
+      21120,
+      4646
+    ],
+    "AG_COMB_Diffuser": [
+      9600,
+      2112
+    ],
+    "AG_COMB_DiffuserStruts": [
+      720,
+      720
+    ],
+    "AG_COMB_DilutionCollars": [
+      72960,
+      16050
+    ],
+    "AG_COMB_Dome": [
+      9836,
+      2162
+    ],
+    "AG_COMB_FuelNozzles": [
+      35040,
+      7708
+    ],
+    "AG_COMB_HeatShields": [
+      9276,
+      2370
+    ],
+    "AG_COMB_Igniters": [
+      1032,
+      478
+    ],
+    "AG_COMB_InnerCase": [
+      3840,
+      844
+    ],
+    "AG_COMB_LinerInner": [
+      44556,
+      9802
+    ],
+    "AG_COMB_LinerOuter": [
+      51916,
+      11420
+    ],
+    "AG_COMB_OuterCase": [
+      20736,
+      4560
+    ],
+    "AG_COMB_Swirlers": [
+      36000,
+      7920
+    ],
+    "AG_EXH_CoreNozzle": [
+      3840,
+      3840
+    ],
+    "AG_EXH_FrameStruts": [
+      1632,
+      1632
+    ],
+    "AG_EXH_Plug": [
+      1792,
+      1792
+    ],
+    "AG_EXH_RearFrame": [
+      5120,
+      5120
+    ],
+    "AG_EXH_ShaftStub": [
+      124,
+      124
+    ],
+    "AG_FAN_AnnulusFillers": [
+      28160,
+      6194
+    ],
+    "AG_FAN_Blades": [
+      109648,
+      24122
+    ],
+    "AG_FAN_Disk": [
+      19536,
+      4296
+    ],
+    "AG_FAN_Spinner": [
+      11264,
+      2478
+    ],
+    "AG_FAN_SpinnerFairing": [
+      13056,
+      2872
+    ],
+    "AG_FAN_SpinnerScrews": [
+      11520,
+      920
+    ],
+    "AG_FAN_Case": [
+      32768,
+      7208
+    ],
+    "AG_FAN_CaseBolts": [
+      57344,
+      15968
+    ],
+    "AG_FAN_CaseDressing": [
+      9996,
+      2198
+    ],
+    "AG_FAN_CaseRibs": [
+      18432,
+      4054
+    ],
+    "AG_FAN_LinerAft": [
+      6144,
+      1350
+    ],
+    "AG_FAN_LinerFwd": [
+      6144,
+      1350
+    ],
+    "AG_FAN_OGV": [
+      61776,
+      13590
+    ],
+    "AG_FAN_RubStrip": [
+      6144,
+      1350
+    ],
+    "AG_FAN_Splitter": [
+      16896,
+      3716
+    ],
+    "AG_HPC_R1_Blades": [
+      5712,
+      5712
+    ],
+    "AG_HPC_R2_Blades": [
+      5984,
+      5984
+    ],
+    "AG_HPC_R3_Blades": [
+      101184,
+      22260
+    ],
+    "AG_HPC_R3_Disk": [
+      36864,
+      8110
+    ],
+    "AG_HPC_R3_DrumBolts": [
+      26880,
+      7780
+    ],
+    "AG_HPC_R4_Blades": [
+      6528,
+      6528
+    ],
+    "AG_HPC_R5_Blades": [
+      6800,
+      6800
+    ],
+    "AG_HPC_R6_Blades": [
+      7072,
+      7072
+    ],
+    "AG_HPC_R7_Blades": [
+      7344,
+      7344
+    ],
+    "AG_HPC_R8_Blades": [
+      7616,
+      7616
+    ],
+    "AG_HPC_R9_Blades": [
+      7888,
+      7888
+    ],
+    "AG_HPC_DrumAft": [
+      6656,
+      6656
+    ],
+    "AG_HPC_DrumFwd": [
+      6144,
+      6144
+    ],
+    "AG_HPC_S1_Vanes": [
+      7072,
+      7072
+    ],
+    "AG_HPC_S2_Vanes": [
+      7344,
+      7344
+    ],
+    "AG_HPC_Case": [
+      12288,
+      2702
+    ],
+    "AG_HPC_CaseBolts": [
+      43008,
+      12446
+    ],
+    "AG_HPC_S3_InnerShroud": [
+      4608,
+      1012
+    ],
+    "AG_HPC_S3_UnisonRing": [
+      6144,
+      1350
+    ],
+    "AG_HPC_S3_Vanes": [
+      112384,
+      24722
+    ],
+    "AG_HPC_S3_VSVLinkage": [
+      45312,
+      9968
+    ],
+    "AG_HPC_S4_Vanes": [
+      7888,
+      7888
+    ],
+    "AG_HPC_S5_Vanes": [
+      8160,
+      8160
+    ],
+    "AG_HPC_S6_Vanes": [
+      8432,
+      8432
+    ],
+    "AG_HPC_S7_Vanes": [
+      8704,
+      8704
+    ],
+    "AG_HPC_S8_Vanes": [
+      8976,
+      8976
+    ],
+    "AG_HPC_S9_Vanes": [
+      9248,
+      9248
+    ],
+    "AG_HPC_CaseAft": [
+      8320,
+      8320
+    ],
+    "AG_HPC_CaseFwd": [
+      7680,
+      7680
+    ],
+    "AG_HPT_Disks": [
+      4608,
+      4608
+    ],
+    "AG_HPT_R1_Blades": [
+      7344,
+      7344
+    ],
+    "AG_HPT_R2_Blades": [
+      7344,
+      7344
+    ],
+    "AG_HPT_Case": [
+      5760,
+      5760
+    ],
+    "AG_HPT_NGV1": [
+      5168,
+      5168
+    ],
+    "AG_HPT_NGV2": [
+      5168,
+      5168
+    ],
+    "AG_LPC_Drum": [
+      9216,
+      9216
+    ],
+    "AG_LPC_R1_Blades": [
+      6256,
+      6256
+    ],
+    "AG_LPC_R2_Blades": [
+      6256,
+      6256
+    ],
+    "AG_LPC_R3_Blades": [
+      6256,
+      6256
+    ],
+    "AG_LPC_Case": [
+      11520,
+      11520
+    ],
+    "AG_LPC_S1_Vanes": [
+      7888,
+      7888
+    ],
+    "AG_LPC_S2_Vanes": [
+      7888,
+      7888
+    ],
+    "AG_LPC_S3_Vanes": [
+      7888,
+      7888
+    ],
+    "AG_LPC_Struts": [
+      1088,
+      1088
+    ],
+    "AG_LPC_TransitionDuct": [
+      5120,
+      5120
+    ],
+    "AG_LPT_Drum": [
+      7168,
+      7168
+    ],
+    "AG_LPT_R1_Blades": [
+      8432,
+      8432
+    ],
+    "AG_LPT_R2_Blades": [
+      8976,
+      8976
+    ],
+    "AG_LPT_R3_Blades": [
+      9520,
+      9520
+    ],
+    "AG_LPT_R4_Blades": [
+      10064,
+      10064
+    ],
+    "AG_LPT_Case": [
+      11520,
+      11520
+    ],
+    "AG_LPT_NGV1": [
+      7616,
+      7616
+    ],
+    "AG_LPT_NGV2": [
+      8160,
+      8160
+    ],
+    "AG_LPT_NGV3": [
+      8704,
+      8704
+    ],
+    "AG_LPT_NGV4": [
+      9248,
+      9248
+    ]
+  }
+}

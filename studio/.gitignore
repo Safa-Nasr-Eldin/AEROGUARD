@@ -1,0 +1,9 @@
+# Generated or large outputs stay local (Phase 0 amendment DR-02).
+node_modules/
+dist/
+.artifacts/
+assets/build/
+bench/public/lookdev/
+__pycache__/
+*.blend1
+.references/

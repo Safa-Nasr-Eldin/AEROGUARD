@@ -1,0 +1,49 @@
+{
+  "name": "aeroguard-studio",
+  "private": true,
+  "version": "0.0.0",
+  "description": "AEROGUARD Engine Intelligence Studio: FD001 remaining-useful-life regression, interactive engine and presentation.",
+  "type": "module",
+  "scripts": {
+    "data:sync": "node scripts/data/sync-data.mjs",
+    "data:evidence": "cd .. && D:\\Tools\\R\\bin\\Rscript.exe --vanilla studio/scripts/data/export_model_evidence.R",
+    "predev": "npm run data:sync",
+    "dev": "vite --host 127.0.0.1 --port 5180 --strictPort",
+    "prebuild": "npm run data:sync",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 5181 --strictPort",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint src tests e2e",
+    "test": "node --test tests/data.test.ts",
+    "e2e": "playwright test",
+    "asset:production": "cd .. && py -I studio/scripts/assets/run_blender.py studio/assets/blender/build_production.py && cd studio && node scripts/assets/compress-production.mjs",
+    "bench": "vite bench --port 5174 --strictPort",
+    "bench:build": "vite build bench",
+    "asset:meshopt": "node scripts/assets/compress-lookdev.mjs",
+    "protect:check": "node scripts/verification/protect.mjs check docs/verification/baseline-snapshot.json"
+  },
+  "dependencies": {
+    "gsap": "^3.15.1",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "three": "0.187.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@gltf-transform/core": "4.5.1",
+    "@gltf-transform/extensions": "4.5.1",
+    "@gltf-transform/functions": "4.5.1",
+    "@playwright/test": "^1.58.0",
+    "@types/node": "^24.19.4",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@types/three": "^0.187.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "eslint": "^10.16.0",
+    "eslint-plugin-react-hooks": "^7.1.1",
+    "meshoptimizer": "1.3.0",
+    "typescript": "^6.0.3",
+    "typescript-eslint": "^8.75.0",
+    "vite": "8.4.1"
+  }
+}

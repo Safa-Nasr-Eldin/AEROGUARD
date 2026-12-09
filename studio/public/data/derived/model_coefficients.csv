@@ -1,0 +1,11 @@
+"model","term","estimate"
+"age","(Intercept)",187.916627450602
+"age","cycle",-0.736240599307023
+"age_sensor_3","(Intercept)",4843.04643448753
+"age_sensor_3","cycle",-0.594062800623976
+"age_sensor_3","sensor_3",-2.93651806420583
+"expanded","(Intercept)",5932.56346080449
+"expanded","cycle",-0.454566712430469
+"expanded","sensor_3",-0.817193811313223
+"expanded","sensor_11",-58.2948999950844
+"expanded","sensor_4",-1.20951168675333
